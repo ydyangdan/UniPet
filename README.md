@@ -1,3 +1,5 @@
+
+
 # UniPet
 
 [中文文档](README_zh.md)
@@ -217,8 +219,8 @@ npm run smoke:overlay
 npm start
 ```
 
-`npm run check` runs the overlay tests and connector tests for OpenClaw,
-DeepSeek-TUI, Codex, and Claude Code.
+`npm run check` runs overlay syntax checks and tests, plus connector tests
+for OpenClaw, DeepSeek-TUI, Codex, and Claude Code.
 `npm run smoke:overlay` starts a temporary local overlay, sends each core state,
 checks the bridge view, and then stops the runtime.
 
